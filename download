@@ -1,0 +1,6 @@
+# local database and exports (re-created automatically)
+data/
+__pycache__/
+*.pyc
+# never commit passwords
+.streamlit/secrets.toml
